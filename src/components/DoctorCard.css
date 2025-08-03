@@ -1,0 +1,21 @@
+.doctor-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.doctor-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.available {
+  color: green;
+}
+
+.unavailable {
+  color: red;
+}
